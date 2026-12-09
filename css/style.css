@@ -1,0 +1,25 @@
+body{
+  background-color: orange;
+  color: black;
+  text-align: center;
+}
+#pestanas{
+  background-color: yellow;
+  border-radius: 15px;
+  
+}
+.navbar-brand{
+  color: black;
+}
+h2{
+  background-color: rgb(75, 99, 255);
+  padding: 5px;
+  border-radius: 10px;
+  
+}
+main{
+  margin: 25px;
+  border-radius: 10px;
+  background-color: rgb(75, 99, 255);
+
+}
