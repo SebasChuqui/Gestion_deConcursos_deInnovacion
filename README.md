@@ -1,1 +1,1 @@
-# Gestion_deConcursos_deInnovacion
+# Sistema de Gestión de Concursos de Innovación
